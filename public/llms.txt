@@ -1,0 +1,42 @@
+# Shree Krishna Hebbar K S
+
+Native Android engineer and Cloud Computing MSc student based in Bengaluru, India.
+
+## Identity
+- Name: Shree Krishna Hebbar K S
+- Brand: SKHKS
+- Role: Native Android Engineer & Cloud Computing Student
+- Location: Bengaluru, India
+- Email: skhks.dev@gmail.com
+- GitHub: https://github.com/s-k-0-0
+- LinkedIn: https://www.linkedin.com/in/shree-krishna-hebbar-k-s
+
+## Portfolio
+The portfolio describes selected Android and software projects, technical skills, education, and contact information.
+
+## Apps
+
+### Remember Me
+An offline birthday reminder app for Android.
+- Google Play: https://play.google.com/store/apps/details?id=com.kax.rememberme
+- Privacy policy: /privacy-policy/remember-me
+- Description: Stores birthdays, gift ideas, notes, relationship tags, and reminder preferences locally.
+- Technologies: Kotlin, Jetpack Compose, Material 3, MVVM, Room, AlarmManager, local notifications
+
+### Link Vault
+An offline-first personal bookmark manager for Android.
+- Package: com.kax.across
+- Privacy policy: /privacy-policy
+- Description: Saves links locally and fetches publicly available webpage metadata when initiated by the user.
+- Technologies: Kotlin, Jetpack Compose, SQLite/Room
+
+## Other Projects
+- Focus Detox: An Android digital wellness app using AccessibilityService, Kotlin, Coroutines, Jetpack Compose, and MVVM.
+- Optimus: A Kotlin and Firebase fitness app with QR-code attendance and location-based gym discovery.
+- Learning Management System: A React, Node.js, PostgreSQL, and Supabase multi-tenant learning platform with row-level access policies.
+
+## Main Sections
+- /#projects
+- /#skills
+- /#education
+- /#contact
