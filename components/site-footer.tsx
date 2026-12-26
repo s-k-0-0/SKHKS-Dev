@@ -7,12 +7,7 @@ export function SiteFooter() {
         <p>
           &copy; {new Date().getFullYear()} {profile.name}. Simplify. Trust. Repeat.
         </p>
-        <div className="flex items-center gap-4">
-          <a href="/privacy-policy" className="transition-colors hover:text-paper">
-            Privacy
-          </a>
-          <p>{profile.location}</p>
-        </div>
+        <p>{profile.location}</p>
       </div>
     </footer>
   )

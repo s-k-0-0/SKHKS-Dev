@@ -18,9 +18,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${siteUrl}/privacy-policy`,
-      lastModified: new Date('2026-12-14'),
+      lastModified: new Date('2026-12-16'),
       changeFrequency: 'yearly',
       priority: 0.5,
+    },
+    {
+      url: `${siteUrl}/across-the-internet`,
+      lastModified: new Date('2026-12-16'),
+      changeFrequency: 'monthly',
+      priority: 0.7,
     },
     {
       url: `${siteUrl}/privacy-policy/remember-me`,

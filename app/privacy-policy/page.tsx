@@ -2,11 +2,11 @@ import type { Metadata } from 'next'
 import { profile } from '@/lib/portfolio-data'
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy - Link Vault',
-  description: 'Privacy policy for Link Vault, an offline-first personal bookmark manager.',
+  title: 'Privacy Policy - Across The Internet',
+  description: 'Privacy policy for Across The Internet, an offline-first personal bookmark manager.',
 }
 
-export default function LinkVaultPrivacyPolicyPage() {
+export default function AcrossTheInternetPrivacyPolicyPage() {
   return (
     <div className="min-h-screen bg-[#07080b] text-[#f3f4f6]">
       <header className="border-b border-white/10 bg-[#07080b]/95 backdrop-blur">
@@ -17,36 +17,36 @@ export default function LinkVaultPrivacyPolicyPage() {
           >
             &larr; Back to portfolio
           </a>
-          <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#9ca3af]">Link Vault</span>
+          <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#9ca3af]">Across The Internet</span>
         </div>
       </header>
 
       <main className="mx-auto max-w-3xl px-4 py-8 sm:px-6 sm:py-12">
         <article className="rounded-[20px] border border-[#2d313d] bg-gradient-to-br from-[#21242e] via-[#14161d] to-[#0c0d12] px-5 py-7 shadow-2xl shadow-black/20 sm:px-8 sm:py-10">
           <span className="mb-3 inline-block rounded-full border border-[#2d313d] bg-[#1f222c] px-3 py-1 text-[11px] font-bold uppercase tracking-[0.14em] text-white">
-            Link Vault &bull; Privacy Policy
+            Across The Internet &bull; Privacy Policy
           </span>
 
           <h1 className="mb-2 text-3xl font-bold leading-tight text-white sm:text-[32px]">
-            Privacy Policy for Link Vault
+            Privacy Policy for Across The Internet
           </h1>
           <p className="mb-6 text-sm text-[#9ca3af]">
             <strong className="text-[#d6dae3]">Developer:</strong> SKHKS (Independent Developer)
             <br />
-            <strong className="text-[#d6dae3]">Application:</strong> Link Vault (<code className="rounded-md border border-[#2d313d] bg-[#1e212b] px-1.5 py-0.5 text-xs text-white">com.kax.across</code>)
+            <strong className="text-[#d6dae3]">Application:</strong> Across The Internet (<code className="rounded-md border border-[#2d313d] bg-[#1e212b] px-1.5 py-0.5 text-xs text-white">com.kax.across</code>)
             <br />
-            <strong className="text-[#d6dae3]">Effective Date:</strong> December 14, 2026
+            <strong className="text-[#d6dae3]">Effective Date:</strong> December 16, 2026
           </p>
 
           <div className="my-[18px] rounded-[14px] border border-[#2d313d] bg-[#101218] px-4 py-4 text-[#d6dae3]">
-            <strong className="text-white">Quick Summary:</strong> Link Vault is an offline-first personal bookmark manager.
-            {' '}SKHKS does not operate user-data servers, does not require an account, does not display ads,
-            and does not collect, sell, or share your personal information. Your saved links stay on your device.
+            <strong className="text-white">Quick Summary:</strong> Across The Internet is an offline-first personal
+            bookmark manager. SKHKS does not operate user-data servers, does not require an account, does not display
+            ads, and does not collect, sell, or share your personal information. Your saved links stay on your device.
           </div>
 
           <PolicySection title="1. Information We Collect and Store">
             <p>
-              Link Vault is designed to operate locally on your Android device without user registration or
+              Across The Internet is designed to operate locally on your Android device without user registration or
               developer-hosted cloud databases.
             </p>
             <ul>
@@ -57,11 +57,11 @@ export default function LinkVaultPrivacyPolicyPage() {
                 SQLite/Room database and local app preferences. SKHKS has no access to this data.
               </li>
               <li>
-                <strong>No Analytics, Ad Trackers, or Crash SDKs:</strong> Link Vault does not include third-party
+                <strong>No Analytics, Ad Trackers, or Crash SDKs:</strong> Across The Internet does not include third-party
                 advertising SDKs, behavioral analytics trackers, or remote crash-reporting SDKs.
               </li>
               <li>
-                <strong>No Personal Account Data:</strong> Link Vault does not ask for your name, email address,
+                <strong>No Personal Account Data:</strong> Across The Internet does not ask for your name, email address,
                 phone number, contacts, precise location, camera, or microphone.
               </li>
             </ul>
@@ -69,8 +69,8 @@ export default function LinkVaultPrivacyPolicyPage() {
 
           <PolicySection title="2. Network Requests &amp; Permissions">
             <p>
-              Link Vault requests only standard network permissions (<code>INTERNET</code> and
-              {' '}<code>ACCESS_NETWORK_STATE</code>) for two user-initiated purposes:
+              Across The Internet requests only standard network permissions (<code>INTERNET</code> and
+              {' '}<code>ACCESS_NETWORK_STATE</code>) for user-initiated purposes:
             </p>
             <ul>
               <li>
@@ -94,7 +94,7 @@ export default function LinkVaultPrivacyPolicyPage() {
 
           <PolicySection title="3. In-App Purchases (Google Play Billing)">
             <p>
-              Link Vault offers an optional one-time upgrade (<strong>Full User</strong>, Product ID:{' '}
+              Across The Internet offers an optional one-time upgrade (<strong>Full User</strong>, Product ID:{' '}
               <code>full_user</code>) processed exclusively through <strong>Google Play Billing</strong>.
             </p>
             <ul>
@@ -108,8 +108,8 @@ export default function LinkVaultPrivacyPolicyPage() {
                 .
               </li>
               <li>
-                To support offline verification of your Full User unlock, Link Vault caches your Play purchase
-                verification receipt (<code>productId</code>, <code>orderId</code>, <code>purchaseToken</code>,
+                To support offline verification of your Full User unlock, Across The Internet caches your Play
+                purchase verification receipt (<code>productId</code>, <code>orderId</code>, <code>purchaseToken</code>,
                 and <code>purchaseTime</code>) locally on your device, encrypted with hardware-backed{' '}
                 <strong>Android Keystore (AES-256-GCM)</strong>.
               </li>
@@ -139,13 +139,13 @@ export default function LinkVaultPrivacyPolicyPage() {
             <ul>
               <li>Delete any individual bookmark inside the app using the delete button on a card.</li>
               <li>Delete all saved bookmarks at once using the Clear All option inside the app.</li>
-              <li>Permanently remove all app data by clearing storage in Android Settings or uninstalling Link Vault.</li>
+              <li>Permanently remove all app data by clearing storage in Android Settings or uninstalling Across The Internet.</li>
             </ul>
           </PolicySection>
 
           <PolicySection title="6. Children&apos;s Privacy">
             <p>
-              Link Vault does not knowingly collect any personal information from children under the age of 13
+              Across The Internet does not knowingly collect any personal information from children under the age of 13
               (or the applicable minimum age in your jurisdiction). If you believe a child has contacted us and
               shared personal information via email, please reach out so we can delete that correspondence.
             </p>
@@ -159,7 +159,7 @@ export default function LinkVaultPrivacyPolicyPage() {
           </PolicySection>
 
           <PolicySection title="8. Contact">
-            <p>If you have any questions or privacy inquiries regarding Link Vault, please contact the developer:</p>
+            <p>If you have any questions or privacy inquiries regarding Across The Internet, please contact the developer:</p>
             <p className="mb-0">
               <strong>Developer:</strong> SKHKS (Indie Developer)
               <br />

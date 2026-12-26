@@ -109,6 +109,15 @@ function ProjectCard({ project }: { project: Project }) {
           </li>
         ))}
       </ul>
+      {project.pageHref && (
+        <a
+          href={project.pageHref}
+          className="inline-flex w-fit items-center gap-1.5 rounded-md text-sm font-semibold underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
+        >
+          Learn more
+          <ArrowUpRight aria-hidden="true" className="size-4" />
+        </a>
+      )}
       {project.links.map((link) => (
         <a
           key={link.href}

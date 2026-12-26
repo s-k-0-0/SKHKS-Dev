@@ -21,6 +21,7 @@ export type Project = {
   stack: string[]
   links: ProjectLink[]
   image?: { src: string; width: number; height: number }
+  pageHref?: string
   featured: boolean
 }
 
@@ -38,6 +39,17 @@ export const projects: Project[] = [
     links: [{ label: 'View on Google Play', href: 'https://play.google.com/store/apps/details?id=com.kax.rememberme' }],
     image: { src: '/images/remember-me-feature.png', width: 1024, height: 500 },
     featured: true,
+  },
+  {
+    name: 'Across the Internet',
+    kind: 'Android app · Link manager',
+    description:
+      'An offline-first link manager that saves links from any app in one tap, automatically sorts them, and makes them easy to find with offline full-text search.',
+    highlights: ['One-tap saving and automatic sorting', 'Offline full-text search with no ads or account'],
+    stack: ['Kotlin', 'Jetpack Compose', 'Room', 'Offline-first'],
+    links: [{ label: 'View on Google Play', href: 'https://play.google.com/store/apps/details?id=com.kax.across' }],
+    pageHref: '/across-the-internet',
+    featured: false,
   },
   {
     name: 'Focus Detox',
